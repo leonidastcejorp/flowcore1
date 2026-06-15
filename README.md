@@ -25,6 +25,15 @@ Built on Playwright with advanced fingerprint spoofing and proxy rotation.
 | **Watcher** | Cron-based pipeline monitoring | ✅ Stable |
 | **Fingerprint** | Browser fingerprint spoofing engine | ✅ Stable |
 
+## 📖 Documentation
+
+See the [Tutorial Guide](docs/TUTORIAL.md) for complete usage instructions, including:
+- Account creation with the Registrar module
+- Web scraping with anti-detection
+- Proxy configuration and management
+- Browser fingerprint spoofing
+- Troubleshooting common issues
+
 ## 🚀 Quick Start
 
 ```bash
